@@ -1,0 +1,82 @@
+.page {
+  padding: 2rem 1rem;
+}
+
+.dynamic-list {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.dynamic-list input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.dynamic-list button {
+  background: var(--red-to-pink-to-purple-horizontal-gradient, linear-gradient(90deg, #f0060b 0%, #cc26d5 52.6%, #7702ff 100%));
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.dynamic-list button[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #eee;
+  font-size: 1.05rem;
+}
+
+.remove-btn {
+  background: #f0060b;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.95rem;
+  margin-left: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.remove-btn:hover {
+  background: #cc26d5;
+}
+
+.empty-msg {
+  color: #888;
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+@media (max-width: 650px) {
+  .dynamic-list {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+}

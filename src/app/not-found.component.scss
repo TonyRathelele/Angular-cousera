@@ -1,0 +1,26 @@
+.not-found {
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.not-found h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.not-found .back-home {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.5rem 1.25rem;
+  background: var(--red-to-pink-to-purple-horizontal-gradient, linear-gradient(90deg, #f0060b 0%, #cc26d5 52.6%, #7702ff 100%));
+  color: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.not-found .back-home:hover {
+  background: #cc26d5;
+}
+
